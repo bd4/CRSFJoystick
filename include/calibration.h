@@ -44,10 +44,10 @@ typedef struct btn_config {
     bool invert;
 } btn_config;
 
-#define NUM_BUTTONS 8
+#define NUM_BUTTONS 5
 btn_config btn_map[NUM_BUTTONS] = {
     {
-    5,                    // channel
+    8,                    // channel
     0,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
@@ -55,7 +55,7 @@ btn_config btn_map[NUM_BUTTONS] = {
     },
 
     {
-    6,                    // channel
+    9,                    // channel
     1,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
@@ -63,7 +63,7 @@ btn_config btn_map[NUM_BUTTONS] = {
     },
 
     {
-    7,                    // channel
+    10,                    // channel
     2,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
@@ -71,7 +71,7 @@ btn_config btn_map[NUM_BUTTONS] = {
     },
 
     {
-    8,                    // channel
+    11,                    // channel
     3,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
@@ -79,32 +79,8 @@ btn_config btn_map[NUM_BUTTONS] = {
     },
 
     {
-    9,                    // channel
-    4,                    // id
-    CHANNEL_AUX_SW_MID,   // lower bound
-    CHANNEL_AUX_SW_HIGH,  // upper bound
-    false                 // invert
-    },
-
-    {
-    10,                    // channel
-    5,                    // id
-    CHANNEL_AUX_SW_MID,   // lower bound
-    CHANNEL_AUX_SW_HIGH,  // upper bound
-    false                 // invert
-    },
-
-    {
-    11,                    // channel
-    6,                    // id
-    CHANNEL_AUX_SW_MID,   // lower bound
-    CHANNEL_AUX_SW_HIGH,  // upper bound
-    false                 // invert
-    },
-
-    {
     12,                    // channel
-    7,                    // id
+    4,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
     true                  // invert  - EX FOR INVERT
