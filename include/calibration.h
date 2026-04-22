@@ -44,19 +44,11 @@ typedef struct btn_config {
     bool invert;
 } btn_config;
 
-#define NUM_BUTTONS 5
+#define NUM_BUTTONS 8
 btn_config btn_map[NUM_BUTTONS] = {
     {
-    8,                    // channel
-    4,                    // id
-    CHANNEL_AUX_SW_MID,   // lower bound
-    CHANNEL_AUX_SW_HIGH,  // upper bound
-    false                 // invert
-    },
-
-    {
     9,                    // channel
-    5,                    // id
+    0,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
     false                 // invert
@@ -64,7 +56,7 @@ btn_config btn_map[NUM_BUTTONS] = {
 
     {
     10,                    // channel
-    6,                    // id
+    1,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
     false                 // invert
@@ -72,7 +64,7 @@ btn_config btn_map[NUM_BUTTONS] = {
 
     {
     11,                    // channel
-    7,                    // id
+    2,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
     false                 // invert
@@ -80,10 +72,42 @@ btn_config btn_map[NUM_BUTTONS] = {
 
     {
     12,                    // channel
-    8,                    // id
+    3,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
-    true                  // invert  - EX FOR INVERT
+    false                 // invert
+    },
+
+    {
+    13,                    // channel
+    4,                    // id
+    CHANNEL_AUX_SW_MID,   // lower bound
+    CHANNEL_AUX_SW_HIGH,  // upper bound
+    false                  // invert
+    },
+
+    {
+    14,                    // channel
+    5,                    // id
+    CHANNEL_AUX_SW_MID,   // lower bound
+    CHANNEL_AUX_SW_HIGH,  // upper bound
+    false                  // invert
+    },
+
+    {
+    15,                    // channel
+    6,                    // id
+    CHANNEL_AUX_SW_MID,   // lower bound
+    CHANNEL_AUX_SW_HIGH,  // upper bound
+    false                  // invert
+    },
+
+    {
+    17,                    // channel
+    7,                    // id
+    CHANNEL_AUX_SW_MID,   // lower bound
+    CHANNEL_AUX_SW_HIGH,  // upper bound
+    false                  // invert
     }
 };
 

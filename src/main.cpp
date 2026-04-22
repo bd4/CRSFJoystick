@@ -94,14 +94,23 @@ void packetChannels()
       JOYSTICK_HIGH);
     gamepad.SetRz(map_data);
 
-    // S0 - Channel 7
+    // Slider - Channel 7
     channel_data = crsf.getChannel(7);
     map_data = map(channel_data, \
       CHANNEL_7_LOW_EP,          \
       CHANNEL_7_HIGH_EP,         \
       JOYSTICK_LOW,              \
       JOYSTICK_HIGH);
-    gamepad.SetS0(map_data);
+    gamepad.SetSlider(map_data);
+
+    // Dial - Channel 8
+    channel_data = crsf.getChannel(8);
+    map_data = map(channel_data, \
+      CHANNEL_8_LOW_EP,          \
+      CHANNEL_8_HIGH_EP,         \
+      JOYSTICK_LOW,              \
+      JOYSTICK_HIGH);
+    gamepad.SetDial(map_data);
 
     // Ry - unused
     // gamepad.SetRy(map_data);
