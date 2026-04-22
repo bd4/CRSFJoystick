@@ -48,7 +48,7 @@ typedef struct btn_config {
 btn_config btn_map[NUM_BUTTONS] = {
     {
     8,                    // channel
-    0,                    // id
+    4,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
     false                 // invert
@@ -56,7 +56,7 @@ btn_config btn_map[NUM_BUTTONS] = {
 
     {
     9,                    // channel
-    1,                    // id
+    5,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
     false                 // invert
@@ -64,7 +64,7 @@ btn_config btn_map[NUM_BUTTONS] = {
 
     {
     10,                    // channel
-    2,                    // id
+    6,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
     false                 // invert
@@ -72,7 +72,7 @@ btn_config btn_map[NUM_BUTTONS] = {
 
     {
     11,                    // channel
-    3,                    // id
+    7,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
     false                 // invert
@@ -80,7 +80,7 @@ btn_config btn_map[NUM_BUTTONS] = {
 
     {
     12,                    // channel
-    4,                    // id
+    8,                    // id
     CHANNEL_AUX_SW_MID,   // lower bound
     CHANNEL_AUX_SW_HIGH,  // upper bound
     true                  // invert  - EX FOR INVERT
